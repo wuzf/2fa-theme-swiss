@@ -1,0 +1,96 @@
+/* Swiss Grid (International Typographic Style / Dieter Rams Braun) tokens.
+   Zero border-radius, zero drop shadows, 1px hairline precision.
+   Mirrors src/hostAppearance.js (verified by tests/theme.test.js). */
+.sws-theme {
+  color-scheme: light;
+  --sws-surface: #ffffff;
+  --sws-subtle: #f6f5f2;
+  --sws-hover: #eceae4;
+  --sws-text: #111111;
+  --sws-muted: #575653;
+  --sws-line: #d8d6d0;
+  --sws-stroke: #8c8a84;
+  --sws-accent: #c2410c;
+  --sws-accent-hover: #9a3412;
+  --sws-accent-text: #ffffff;
+  --sws-selected: #ffedd5;
+  --sws-danger: #b91c1c;
+  --sws-danger-background: #fee2e2;
+  --sws-danger-fill: #b91c1c;
+  --sws-danger-fill-hover: #991b1b;
+  --sws-danger-text: #ffffff;
+  --sws-warning: #854d0e;
+  --sws-warning-background: #fef3c7;
+  --sws-success: #166534;
+  --sws-success-background: #dcfce7;
+  --sws-radius: 0px;
+  --sws-control-radius: 0px;
+  --sws-font:
+    "Helvetica Neue", Inter, Arial, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --sws-code-font:
+    ui-monospace, "SF Mono", SFMono-Regular, "JetBrains Mono", Menlo, Consolas,
+    monospace;
+  --sws-gap: 20px;
+  --sws-card-padding: 20px;
+  --sws-code-size: 2.3rem;
+  --sws-touch: 44px;
+}
+
+[data-theme="dark"] .sws-theme {
+  color-scheme: dark;
+  --sws-surface: #151618;
+  --sws-subtle: #0d0e10;
+  --sws-hover: #202226;
+  --sws-text: #f2f2f0;
+  --sws-muted: #9ca0a8;
+  --sws-line: #2b2e33;
+  --sws-stroke: #525760;
+  --sws-accent: #fb923c;
+  --sws-accent-hover: #fdba74;
+  --sws-accent-text: #271002;
+  --sws-selected: #362010;
+  --sws-danger: #f87171;
+  --sws-danger-background: #3b1619;
+  --sws-danger-fill: #f87171;
+  --sws-danger-fill-hover: #fca5a5;
+  --sws-danger-text: #2a0709;
+  --sws-warning: #facc15;
+  --sws-warning-background: #362c0b;
+  --sws-success: #4ade80;
+  --sws-success-background: #113220;
+}
+
+.sws-theme[data-accent="cobalt"] {
+  --sws-accent: #0047ab;
+  --sws-accent-hover: #003580;
+  --sws-accent-text: #ffffff;
+  --sws-selected: #e0ecff;
+}
+
+[data-theme="dark"] .sws-theme[data-accent="cobalt"] {
+  --sws-accent: #7aaeff;
+  --sws-accent-hover: #9ec3ff;
+  --sws-accent-text: #081c3a;
+  --sws-selected: #172b4d;
+}
+
+.sws-theme[data-accent="ink"] {
+  --sws-accent: #18181b;
+  --sws-accent-hover: #27272a;
+  --sws-accent-text: #ffffff;
+  --sws-selected: #e4e4e7;
+}
+
+[data-theme="dark"] .sws-theme[data-accent="ink"] {
+  --sws-accent: #e4e4e7;
+  --sws-accent-hover: #fafafa;
+  --sws-accent-text: #111113;
+  --sws-selected: #27272a;
+}
+
+.sws-theme[data-density="compact"] {
+  --sws-gap: 12px;
+  --sws-card-padding: 14px;
+  --sws-code-size: 1.85rem;
+}
