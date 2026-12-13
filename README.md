@@ -1,5 +1,7 @@
 # Swiss Grid（瑞士网格）
 
+**[在线体验此主题](https://2fa-themes.pages.dev/#swiss-for-2fa)**
+
 用编号和细线组织大号验证码。可一键切换智能聚合与全部平铺，按服务或顺序快速查找。
 
 ![浅色桌面预览](preview.webp)
